@@ -1,0 +1,23 @@
+# xmake
+.xmake/
+
+# build directory
+build/
+
+# SQLite database file
+sqlite/*.db
+*.db
+
+# Visual Studio Code
+.vscode/
+
+# Compiled binaries
+*.out
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# RayGUI implementation file (if not tracking source)
+*.c
