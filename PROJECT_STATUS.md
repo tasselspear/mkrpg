@@ -2,9 +2,9 @@
 
 ## 项目概况
 
-**项目名称**: raylib_basic_window
+**项目名称**: mkrpg (raylib_basic_window)
 **创建时间**: 2024年5月23日
-**最后更新**: 2024年5月27日
+**最后更新**: 2026年5月27日
 
 ## 项目描述
 
@@ -148,6 +148,14 @@ xmake project -c vscode
 5. 移植到其他平台 (Linux/macOS)
 
 ---
-**项目名称**: [mkrpg]
-**开发者**: [karla]
+**项目名称**: mkrpg
+**开发者**: karla
 **最后回顾**: 2026年5月27日
+
+## 版本历史
+
+### v1.0 - 2026年5月27日
+- 初始版本：raylib_basic_window 到 mkrpg 重命名
+- Git 仓库初始化并推送到 GitHub (tasselspear/mkrpg)
+- SSH 认证配置成功
+- 程序功能验证通过
